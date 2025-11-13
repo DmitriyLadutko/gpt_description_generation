@@ -1,0 +1,16 @@
+<odoo>
+    <record id="view_product_form_gpt" model="ir.ui.view">
+        <field name="name">product.template.form.gpt</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='group_general']" position="after">
+                <group string="GPT Generator" name="group_gpt">
+                    <field name="gpt_prompt"/>
+                    <field name="gpt_language"/>
+                    <button name="action_generate_description" type="object" string="Сгенерировать описание" class="oe_highlight"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
